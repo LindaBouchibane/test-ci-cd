@@ -1,0 +1,7 @@
+services:
+  app:
+    image: ghcr.io/TON_USER/ci-cd-test:${TAG:-latest}
+    environment:
+      ENV: prod
+    ports:
+      - "8080:80"
